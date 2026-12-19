@@ -1,0 +1,23 @@
+# Core orchestration
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-text-splitters==0.3.11
+
+# Local model (default) and external API (optional)
+langchain-ollama==0.3.10
+langchain-openai==0.3.35
+
+# Embeddings + vector store
+langchain-huggingface==0.3.1
+sentence-transformers==6.3.0
+chromadb==1.5.9
+
+# Web UI, config and PDF reading
+streamlit==1.65.0
+python-dotenv==1.2.4
+pypdf==7.4.1
+
+# PyTorch is installed separately as a CPU-only build to keep the download
+# small (see the README, step 5). This line only keeps pip from pulling the
+# multi-gigabyte CUDA build if it is missing.
+torch>=2.2
